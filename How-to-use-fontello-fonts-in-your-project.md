@@ -25,7 +25,7 @@ TBD
 
 ### IE6
 
-TBD
+TD
 
 ## Troubleshooting
 
