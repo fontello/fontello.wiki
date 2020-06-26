@@ -46,11 +46,12 @@ You may need to do some additional simplification of your drawing, such converti
 1. Select all
 2. Document Properties -> Resize page to drawing or selection
 3. Object -> Ungroup
-4. Path -> Union
-5. Path -> Combine
-6. File -> Vacuum Defs (or Clean up document)
-7. Set the document to use PX units
-8. Save as -> Plain SVG
+4. Path -> Stroke to Path
+5. Path -> Union
+6. Path -> Combine
+7. File -> Clean up document (or Vacuum Defs)
+8. Set the document to use PX units
+9. Save as -> Plain SVG
 
 ### Preparing images in Adobe illustrator
 
