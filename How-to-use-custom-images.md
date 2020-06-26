@@ -46,7 +46,7 @@ You may need to do some additional simplification of your drawing, such converti
 1. Select all
 2. Document Properties -> Resize page to drawing or selection
 3. Object -> Ungroup
-4. Path -> Stroke to Path
+4. (Path -> Stroke to Path – use only if necessary, fixes various issues but makes file a lot larger)
 5. Path -> Union
 6. Path -> Combine
 7. File -> Clean up document (or Vacuum Defs)
