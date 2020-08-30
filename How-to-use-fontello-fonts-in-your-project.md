@@ -27,6 +27,16 @@ TBD
 
 TBD
 
+## Colouring
+To change the colour of an icon, simply change it's css `color` property.
+E.g.
+```css
+.download_icon {
+    color: #FFFFFF; /* make the icon white */
+}
+```
+
+
 ## Troubleshooting
 
 Look at [[problems checklist]]
