@@ -2,7 +2,7 @@
 
 ## What is Fontello
 
-[Fontello](http://fontello.com) is a tool to quickly pack vector images into webfonts. Consider it like [Twitter Bootstrap](http://getbootstrap.com/), but for images. It builds everything necessary to include graphics into your web pages. Also, fontello has a big built-in collection of open source artworks.
+[Fontello](https://fontello.com) is a tool to quickly pack vector images into webfonts. Consider it like [Twitter Bootstrap](http://getbootstrap.com/), but for images. It builds everything necessary to include graphics into your web pages. Also, fontello has a big built-in collection of open source artworks.
 
 If you like stories, here is an [article on CSS Tricks](http://css-tricks.com/fontello-past-future-icon-font-service/) about how fontello was created.
 
@@ -25,7 +25,7 @@ Look at this [nice demo](http://css-tricks.com/examples/IconFont/) of what you c
 
 ## Why fontello is open source and free
 
-Fontello is a pet-project, sponsored by [RC Design](http://forum.rcdesign.ru/) & [Nodeca](http://nodeca.com/). We do it just because we love programming and doing something interesting.
+Fontello is a pet-project, sponsored by [RC Design](http://forum.rcdesign.ru/). We do it just because we love programming and doing something interesting.
 
 Please, note, that fontello is non-commercial project. It is intentional choice to have more time for development. We prefer to spend time for reaching highest quality, instead of making money. That's the main reason, when we select priorities for new features.
 
