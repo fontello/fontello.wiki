@@ -43,7 +43,7 @@ That's all! Interested? Read below, how to do it for your project.
 Well, we expect, that you listened our advice about storing your whole projects on github. Now a couple of ways to tune it for import-export
 
 
-### node.js way - use fontello-cli (recommended for non-programmers)
+### node.js way - use fontello-cli
 
 1. Do you already have `node.js`? If not - [install it](http://nodejs.org/)
 2. Install `fontello-cli` command line utility with `npm install fontello-cli -g` (or locally as a dev dependency)
@@ -74,7 +74,7 @@ FONT_DIR      ?= ./assets/vendor/fontello/src
 
 ### Don't edit below ###
 
-FONTELLO_HOST ?= http://fontello.com
+FONTELLO_HOST ?= https://fontello.com
 
 fontopen:
 	@if test ! `which curl` ; then \
