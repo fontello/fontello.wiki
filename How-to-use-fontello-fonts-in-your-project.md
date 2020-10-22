@@ -19,13 +19,6 @@ to show the font. CLASSNAME would be something like "icon-search" for your searc
 
 That's a bad situation. Try to avoid it if possible. But if you can't  - embed fonts directly into CSS. See example in `<your_font_name>-codes.css`.
 
-### IE7
-
-TBD
-
-### IE6
-
-TBD
 
 ## Colouring
 To change the colour of an icon, simply change it's css `color` property.
