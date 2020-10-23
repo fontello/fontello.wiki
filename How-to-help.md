@@ -23,6 +23,6 @@ If you have ideas of things that can be improved to increase your productivity w
 Contacts
 --------
 
-- [google group](https://groups.google.com/forum/#!forum/fontello) - the best place for any questions & suggestions.
-- [Issue tracker](https://github.com/fontello/fontello/issues) - if you have some outstanding idea or bug report, not yet covered.
+- [gitter](https://gitter.im/fontello/fontello) - the best place for questions.
+- [issue tracker](https://github.com/fontello/fontello/issues) - if you have some outstanding idea or bug report, not yet covered.
 - [email](mailto:vitaly@rcdesign.ru) - if you like to offer something valuable, but like to discuss it private first.
