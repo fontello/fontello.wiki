@@ -27,17 +27,6 @@ Here are our recommendations:
 2. Remove all FAT line attributes. This is not supported by Fontello. In fonts, fat lines are drown by 2 nested contours.
 3. Join all contours to a single outline. This is the last and the most important step. Usually editors automatically set the correct contour direction depending on nesting and black fills.
 
-## Online solution
-
-You can use this website : https://jakearchibald.github.io/svgomg/
-
-
-__Troubleshooting.__
-
-If you see, that contour is missed after import, or have inversed fill:
-
-1. Check that SVG contours were joined prior to import.
-2. Try to reverse direction of missed contours.
 
 ### Preparing images in Inkscape
 
