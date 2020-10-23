@@ -40,7 +40,7 @@ Note that most issues are related to not fontello bug, but to your understanding
 
 Contacts:
 
-- Questions: [Google group](https://groups.google.com/group/fontello/)
+- Questions: [Gitter](https://gitter.im/fontello/fontello)
 - Bug reports: [Issue tracker](https://github.com/fontello/fontello/issues)
 
 Please create new issues in tracker only when you are sure that it's really fontello's problem. For general questions use Google group.
