@@ -21,7 +21,7 @@ That's a bad situation. Try to avoid it if possible. But if you can't  - embed f
 
 
 ## Colouring
-To change the colour of an icon, simply change it's css `color` property.
+To change the colour of an icon, simply change its css `color` property.
 E.g.
 ```css
 .download_icon {
