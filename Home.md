@@ -16,6 +16,7 @@ All collections listed here are distributed under CC-like licenses, and have no 
 * Chunky Pika Icon Set: http://www.smashingmagazine.com/2012/11/11/dutch-icon-set-smashing-edition/
 * Climatic icons http://www.adamwhitcroft.com/climacons/
 * Creative Commons Web Fonts https://github.com/cc-icons/cc-icons
+* Gender Unicorns: https://genderunicorns.com/assets/ (CC BY-SA)
 * Dispicons http://demo.amitjakhu.com/dripicons/
 * Eco Ico http://dribbble.com/shots/665585-Eco-Ico
 * Ggame Icons http://game-icons.net/
