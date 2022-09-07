@@ -1,1 +1,1 @@
-![switch-horizontal](https://user-images.githubusercontent.com/53710487/185554436-220adb84-40dd-4834-9c39-80b662a8b8a5.svg)
+![gift](https://user-images.githubusercontent.com/15894827/188990082-3477d440-6110-49d7-9c2a-c1d2fdda7b4a.svg)
