@@ -1,1 +1,2 @@
-![chair](https://user-images.githubusercontent.com/122876698/236618572-d92b549b-977e-4886-80bc-ef148801b7ab.svg)
+
+![shield_icon](https://github.com/fontello/fontello/assets/80724582/282d74a9-4a93-49f4-9b51-e053aa5bd6a0)
