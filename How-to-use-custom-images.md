@@ -56,6 +56,14 @@ Once you have a single compound path you'll do a "File > Save As", select SVG fr
 
 One trick that may work is to include a rectangle of size 1000x1000 in the Illustrator document, locked with no fill or stroke colour. This will be exported in the SVG, enforcing a minimum size. However, as it's a `rect` rather than a `path`, Fontello will ignore it with a warning message, "Skipped tags and attributes: rect".
 
+### Preparing images in Figma
+
+Do the following to merge your vectors together into a compound path:
+
+1. Select the image that you want to export.
+2. Press `ctrl+e` (alternatively "Figma > Object > Flatten selection")
+3. Export SVG (from right sidebar)
+
 ## Drawing image from scratch
 
 1. We recommend to set height to 1000px and crop width to visible part. Though, fontello automatically rescale image from any size, we don't recommend use very small dimensions, because that can affect precision.
