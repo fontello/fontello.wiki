@@ -33,7 +33,7 @@ Here are our recommendations:
 You may need to do some additional simplification of your drawing, such converting objects and strokes to paths (see the Path menu), in addition to the below. You can check the svg file output in a text editor - if it has worked correctly, you should see a single `<path>` element and an empty `<defs>` element.
 
 1. Select all
-2. Document Properties -> Resize page to drawing or selection
+2. Document Properties -> Resize page to drawing or selection (Inkscape v1.3: Edit -> Resize Page to Selection)
 3. Object -> Ungroup
 4. (Path -> Stroke to Path – use only if necessary, fixes various issues but makes file a lot larger)
 5. Path -> Union
