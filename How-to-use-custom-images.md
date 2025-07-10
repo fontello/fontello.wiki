@@ -24,13 +24,13 @@ You should understand that font formats do not support all of the features that 
 Here are our recommendations:
 
 1. Remove all fills and colors. You can probably leave black fills. In fonts, fill is defined by contour direction.  Make sure that you don't have any complex rules like `evenodd` fills.
-2. Remove all FAT line attributes. This is not supported by Fontello. In fonts, fat lines are drown by 2 nested contours.
+2. Remove all FAT line attributes. This is not supported by Fontello. In fonts, fat lines are drawn by 2 nested contours.
 3. Join all contours to a single outline. This is the last and the most important step. Usually editors automatically set the correct contour direction depending on nesting and black fills.
 
 
 ### Preparing images in Inkscape
 
-You may need to do some additional simplification of your drawing, such converting objects and strokes to paths (see the Path menu), in addition to the below. You can check the svg file output in a text editor - if it has worked correctly, you should see a single `<path>` element and an empty `<defs>` element.
+You may need to do some additional simplification of your drawing, such as converting objects and strokes to paths (see the Path menu), in addition to the below. You can check the SVG file output in a text editor — if it has worked correctly, you should see a single `<path>` element and an empty `<defs>` element.
 
 1. Select all
 2. Document Properties -> Resize page to drawing or selection (Inkscape v1.3: Edit -> Resize Page to Selection)
@@ -52,7 +52,7 @@ Once you have a single compound path you'll do a "File > Save As", select SVG fr
 
 (Note: there are some issues with preserving the entire artboard - the "Save As" appears to trim the artboard to the shortest dimension.  Haven't found an effective way to remedy this so we're working around it in CSS.)
 
-(Note2: Illustrator seem to have some problems with the artboard size and Save As... SVG. The solution : create a new perfect square document about 500px, copy and past your artwork, save in SVG. And now, each time you open an SVG file, **the artboard keep the latest artboard dimension.** You could center correctly your artwork in this artboard, and save again )
+(Note2: Illustrator seem to have some problems with the artboard size and Save As... SVG. The solution: create a new perfect square document about 500px, copy and paste your artwork, save in SVG. And now, each time you open an SVG file, **the artboard keeps the latest artboard dimension.** You could center correctly your artwork in this artboard, and save again.)
 
 One trick that may work is to include a rectangle of size 1000x1000 in the Illustrator document, locked with no fill or stroke colour. This will be exported in the SVG, enforcing a minimum size. However, as it's a `rect` rather than a `path`, Fontello will ignore it with a warning message, "Skipped tags and attributes: rect".
 
@@ -67,5 +67,5 @@ Do the following to merge your vectors together into a compound path:
 ## Drawing image from scratch
 
 1. We recommend to set height to 1000px and crop width to visible part. Though, fontello automatically rescale image from any size, we don't recommend use very small dimensions, because that can affect precision.
-2. Usually, image should be aligned  text baseline, or text middle line. By default, fontello set baseline to 15% from bottom (you can change this). So, if you need to align you icon by baseline - set it's bottom to 15% from paper bottom. And if you wish to align it by middle line - just center it visually on paper.
-3. If you wish to show image in small size, try to draw it "pixel perfect". Here is [wonderful article](https://github.com/blog/1135-the-making-of-octicons) about.
+2. Usually, image should be aligned text baseline, or text middle line. By default, fontello set baseline to 15% from bottom (you can change this). So, if you need to align you icon by baseline — set its bottom to 15% from paper bottom. And if you wish to align it by middle line — just center it visually on paper.
+3. If you wish to show image in small size, try to draw it "pixel perfect". Here is a [wonderful article](https://github.com/blog/1135-the-making-of-octicons) about it.
